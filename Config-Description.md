@@ -16,7 +16,7 @@
 
 ## QQ
 
-### go-cqhttp
+### go-cqhttp (Deprecated)
 
 **Before enabling this notify function, you need to setup [go-cqhttp](https://github.com/Mrs4s/go-cqhttp) server first. You can find the instructions [here](https://docs.go-cqhttp.org/guide/#%E7%AE%80%E4%BB%8B).**
 
