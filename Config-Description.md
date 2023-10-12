@@ -16,7 +16,9 @@
 
 ## QQ
 
-**Before enabling QQ notify function, you need to setup [go-cqhttp](https://github.com/Mrs4s/go-cqhttp) server first. You can find the instructions [here](https://docs.go-cqhttp.org/guide/#%E7%AE%80%E4%BB%8B).**
+### go-cqhttp
+
+**Before enabling this notify function, you need to setup [go-cqhttp](https://github.com/Mrs4s/go-cqhttp) server first. You can find the instructions [here](https://docs.go-cqhttp.org/guide/#%E7%AE%80%E4%BB%8B).**
 
 |   Name    |  Type  |    Default    | Description                                                  |
 | :-------: | :----: | :-----------: | ------------------------------------------------------------ |
@@ -24,6 +26,24 @@
 | QQAddress | string |   127.0.0.1   | go-cqhttp server address.<br />Do **NOT** add additional `http://` at the head of the string.<br /> Program will use http protocol in default. |
 |  QQPort   |  int   |     5700      | go-cqhttp server listening port.                             |
 |  ToQQID   | string | Empty as in `""` | Receiver's QQ ID.                                            |
+
+### Red Protocol (Chronocat)
+
+An alternative way to send notifications to QQ, since go-cqhttp is coming to an end [go-cqhttp/issues/2471](https://github.com/Mrs4s/go-cqhttp/issues/2471).
+
+**Before enabling this notify function, you need to setup [Chronocat](https://github.com/chrononeko/chronocat) server first. You can find the instructions [here](https://chronocat.vercel.app/).**
+
+|   Name    |  Type  |    Default    | Description                                                  |
+| :-------: | :----: | :-----------: | ------------------------------------------------------------ |
+| EnableRed |  bool  |    `false`    | Enable/Disable QQ Red notification.                              |
+| RedAddress | string |   127.0.0.1   | Red server (Chronocat) address.<br />Program uses websocket by default. |
+|  RedPort   |  int   |     16530      | Red server (Chronocat) listening port.                             |
+|  RedToken   |  string   |     Empty as in `""`      | Red server authorization token.                             |
+|  ToQQID   | string | Empty as in `""` | Receiver's QQ ID.                                            |
+
+**Both go-cqhttp and Red Protocol uses the same `ToQQID`, that means:**
+- `ToQQID` should always be set when one of them is enabled.
+- If both of them are enabled, notifications will be sent to the same `ToQQID`.
 
 ## PushPlus
 
