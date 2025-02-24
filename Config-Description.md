@@ -116,7 +116,7 @@ Get your Discord channel Webhook URL first.
 
 |        Name         | Type |   Default   | Description                                                  |
 | :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
-|   EnableGOGAutoClaim    | bool |   `false`    | Enable/Disable playwright headless mode.                     |
+|   EnableGOGAutoClaim    | bool |   `false`    | Enable/Disable GOG auto claim.                     |
 | Cookie  | string  | Empty as in `""` | GOG login credential cookies. |
 
 ### How to get the cookies
