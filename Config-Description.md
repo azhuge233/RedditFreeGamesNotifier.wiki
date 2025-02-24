@@ -56,7 +56,7 @@ An alternative way to send notifications to QQ, since go-cqhttp is coming to an 
 
 ## DingTalk
 
-**You need to setup a DingTalk bot to use this funtion.** Documentation can be found at [企业自建单聊机器人](https://developers.dingtalk.com/document/robots/enterprise-created-chatbot).
+**You need to setup a DingTalk bot to use this function.** Documentation can be found at [企业自建单聊机器人](https://developers.dingtalk.com/document/robots/enterprise-created-chatbot).
 
 A webhook link, which contains the `DingTalkBotToken`  (as in `access_token`), will be generated after adding a bot to a group.
 
