@@ -1,3 +1,17 @@
+## Reddit Related Options
+
+|      Name      |  Type  |    Default    | Description                           |
+| :------------: | :----: | :-----------: | ------------------------------------- |
+| RedditFetchMethod |  string  |    `Html`     | Valid options: `Json`, `Html`.<br />`Html` will use `{subreddit_url}/new` while `Json` uses `{subreddit_url}/new.json`. |
+| RedditSessionCookie | string | Empty as in `""` | Reddit login credential cookie.<br />This may be mandatory if `RedditFetchMethod` is set to `Json`. |
+
+### How to obtain `reddit_session` cookie
+
+- Open developer console in browser and navigate to "Network" tab
+- Visit reddit in the current browser tab, login, then refresh
+- Select one of the first few requests in "Network" tab
+- Check `request headers -> Cookie` in the right panel, you can find the `reddit_session` cookie there
+
 ## Telegram
 
 |      Name      |  Type  |    Default    | Description                           |
