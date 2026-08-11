@@ -125,7 +125,7 @@ Get your Discord channel Webhook URL first.
 |   EnableASF    |  bool  |    `false`    | Enable/Disable ASF IPC auto claim function.                |
 |    ASFIPCUrl    | string | Empty as in `""` | ASF IPC address.<br />Do **NOT** add additional slash("/") at the end of the string. |
 |    ASFIPCPassword    |  string | Empty as in `""` | ASF IPC authentication password.             |
-| NotifyASFResult | bool | `false` | Send/don't send IPC execution result message.<br />If set to `true`, program will send execution result using your enabled notification methods, which may lead to information leaks if you are hosting a public "Free Game Notification" service.<br />Only enable this under private use condition. |
+| NotifyASFResult | bool | `false` | Send/don't send IPC execution result message.<br />If set to `true`, program will send execution result using your enabled notification methods, which may lead to information leaks if you are hosting a public "Free Game Notification" service.<br />Only enable this in private. |
 
 ## GOG Auto Claim
 
